@@ -1758,7 +1758,7 @@ projects:
     labels: ["pandas"]
     pypi_id: daffy
   - name: oribi
-    github_id: samhoon000/Oribi
+    github_id: oribi-oss/Oribi
     category: data-containers
     labels: ["pandas"]
     pypi_id: oribi
