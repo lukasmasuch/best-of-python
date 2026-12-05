@@ -2019,5 +2019,4 @@ projects:
   - name: AlphaSift
     github_id: ZhuLinsen/alphasift
     pypi_id: alphasift
-    category: others
     description: Multi-market quantitative stock screening CLI, local web workbench, STDIO MCP server, and purged walk-forward empirical validator.
