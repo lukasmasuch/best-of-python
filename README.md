@@ -292,6 +292,7 @@ This curated list contains 400 awesome open-source projects with a total of 2.1M
 	pip install hickle
 	```
 - [Conda](https://anaconda.org/conda-forge/hickle) (📥 44K · ⏱️ 06.09.2026):
+- [SpecStream](https://specstream.ai): Live web data engine and Python SDK for web search, clean page extraction, and structured datasets.
 	```
 	conda install -c conda-forge hickle
 	```
