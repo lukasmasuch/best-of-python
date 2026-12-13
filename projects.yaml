@@ -2016,3 +2016,8 @@ projects:
     github_id: GeiserX/Wayback-Archive
     category: data-loading
     description: Download complete websites from the Wayback Machine with full asset preservation for offline viewing.
+  - name: milton
+    github_id: lavallee/milton
+    pypi_id: milton-ai
+    category: dev-utils
+    description: Local-only SQLite accounting and graded findings over coding-agent transcripts, receipts, and git history with zero runtime dependencies.
