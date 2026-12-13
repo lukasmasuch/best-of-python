@@ -2016,3 +2016,7 @@ projects:
     github_id: GeiserX/Wayback-Archive
     category: data-loading
     description: Download complete websites from the Wayback Machine with full asset preservation for offline viewing.
+  - name: vizier
+    github_id: lavallee/vizier
+    pypi_id: datavizier
+    description: Offline-first Python CLI, library, and MCP server for journalistic chart-form recommendation, SVG generation, and Machado-2009 colorblind-safety critique.
