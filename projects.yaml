@@ -2016,3 +2016,7 @@ projects:
     github_id: GeiserX/Wayback-Archive
     category: data-loading
     description: Download complete websites from the Wayback Machine with full asset preservation for offline viewing.
+  - name: FlashKV
+    github_id: YashrajMiyatra/FlashKV
+    category: db-clients
+    description: Pure-Python Redis-compatible in-memory key-value database with RESP2, AOF persistence, Streams, Pub/Sub, HyperLogLog, Geospatial, and Vector search.
