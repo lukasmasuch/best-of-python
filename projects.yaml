@@ -2016,3 +2016,7 @@ projects:
     github_id: GeiserX/Wayback-Archive
     category: data-loading
     description: Download complete websites from the Wayback Machine with full asset preservation for offline viewing.
+  - name: agentest
+    github_id: srpadmanabhuni/agentest
+    pypi_id: agentest-ai
+    description: Offline, deterministic pytest plugin and CLI that checks what AI agents actually did, from recorded traces, with no LLM judge.
