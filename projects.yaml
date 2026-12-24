@@ -1397,6 +1397,10 @@ projects:
     category: data-loading
     pypi_id: pdfmux
     labels: ["python", "pdf", "markdown"]
+  - name: rentroll-noi-calc
+    github_id: hanzili/rentroll-noi-calc
+    category: data-loading
+    labels: ["python", "cli", "csv", "real-estate"]
   - name: excalibur
     github_id: camelot-dev/excalibur
     category: data-loading
