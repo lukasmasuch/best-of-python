@@ -2016,3 +2016,8 @@ projects:
     github_id: GeiserX/Wayback-Archive
     category: data-loading
     description: Download complete websites from the Wayback Machine with full asset preservation for offline viewing.
+  - name: OrnitoRank
+    github_id: emirflux/ornitorank
+    pypi_id: ornitorank
+    category: "dev-utils"
+    description: Deterministic GEO & SEO auditor, GitHub Action CI gate, Citation Hijack engine, zero-hallucination JSON-LD compiler, and 10-tool stdio MCP server.
