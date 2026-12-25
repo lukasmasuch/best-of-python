@@ -2016,3 +2016,7 @@ projects:
     github_id: GeiserX/Wayback-Archive
     category: data-loading
     description: Download complete websites from the Wayback Machine with full asset preservation for offline viewing.
+  - name: eye-verify-citations
+    github_id: lewis-hue/eye-verify-citations
+    category: text
+    description: Zero-dependency Python CLI and library for Crossref and OpenAlex DOI verification, retraction detection, and BibTeX author/year mismatch auditing.
