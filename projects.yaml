@@ -2016,3 +2016,8 @@ projects:
     github_id: GeiserX/Wayback-Archive
     category: data-loading
     description: Download complete websites from the Wayback Machine with full asset preservation for offline viewing.
+  - name: somm
+    github_id: lavallee/somm
+    pypi_id: somm
+    category: infrastructure
+    description: Local-first Python LLM call routing, SQLite telemetry ledger, and cost/latency governance with an optional MCP server.
