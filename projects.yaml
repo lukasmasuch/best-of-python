@@ -2016,3 +2016,8 @@ projects:
     github_id: GeiserX/Wayback-Archive
     category: data-loading
     description: Download complete websites from the Wayback Machine with full asset preservation for offline viewing.
+  - name: Liebreich EU Compliance SDK
+    github_id: Liebreich-Software/liebreich-python
+    pypi_id: liebreich
+    category: data-validation
+    description: Zero-dependency Python SDK and CLI for XRechnung 3.0.2 / ZUGFeRD 2.3 validation, Ed25519 attestation checks, EU VIES/LEI verification, and NIS2/DORA/GDPR/WCAG compliance APIs.
