@@ -2016,3 +2016,8 @@ projects:
     github_id: GeiserX/Wayback-Archive
     category: data-loading
     description: Download complete websites from the Wayback Machine with full asset preservation for offline viewing.
+
+  - name: Advanced Hybrid RAG
+    github_id: ShashankS1011/advanced-hybrid-rag
+    pypi_id: advanced-hybrid-rag
+    category: machine-learning
