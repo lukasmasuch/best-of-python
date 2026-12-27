@@ -93,6 +93,11 @@ projects:
     github_id: ml-tooling/best-of-python-dev
     resource: true
     category: dev-utils
+  - name: branchweft
+    github_id: metraflaxtech-png/branchweft
+    category: dev-utils
+    pypi_id: branchweft
+    description: Local Git CLI and GitHub Action that shows which files changed since your last pull request review, even after a rebase.
   - name: best-of-web-python
     github_id: ml-tooling/best-of-web-python
     resource: true
