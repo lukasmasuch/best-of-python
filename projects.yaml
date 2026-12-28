@@ -1375,6 +1375,9 @@ projects:
     github_id: okfn/messytables
     category: data-loading
     pypi_id: messytables
+  - name: qstocks-filing-tool
+    github_id: Mine-FNL/qstocks-filing-tool
+    category: data-loading
   - name: datatest
     github_id: shawnbrown/datatest
     category: data-loading
