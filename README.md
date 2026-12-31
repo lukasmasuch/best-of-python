@@ -10,14 +10,14 @@
 
 <p align="center">
     <a href="https://best-of.org" title="Best-of Badge"><img src="http://bit.ly/3o3EHNN"></a>
-    <a href="#Contents" title="Project Count"><img src="https://img.shields.io/badge/projects-22-blue.svg?color=5ac4bf"></a>
+    <a href="#Contents" title="Project Count"><img src="https://img.shields.io/badge/projects-2-blue.svg?color=5ac4bf"></a>
     <a href="#Contribution" title="Contributions are welcome"><img src="https://img.shields.io/badge/contributions-welcome-green.svg"></a>
     <a href="https://github.com/ml-tooling/best-of-python/releases" title="Best-of Updates"><img src="https://img.shields.io/github/release-date/ml-tooling/best-of-python?color=green&label=updated"></a>
     <a href="https://mltooling.substack.com/subscribe" title="Subscribe to newsletter"><img src="http://bit.ly/2Md9rxM"></a>
     <a href="https://twitter.com/mltooling" title="Follow on Twitter"><img src="https://img.shields.io/twitter/follow/mltooling.svg?style=social&label=Follow"></a>
 </p>
 
-This curated list contains 22 awesome open-source projects with a total of 47K stars grouped into 13 categories. All projects are ranked by a project-quality score, which is calculated based on various metrics automatically collected from GitHub and different package managers. If you like to add or update projects, feel free to open an [issue](https://github.com/ml-tooling/best-of-python/issues/new/choose), submit a [pull request](https://github.com/ml-tooling/best-of-python/pulls), or directly edit the [projects.yaml](https://github.com/ml-tooling/best-of-python/edit/main/projects.yaml). Contributions are very welcome!
+This curated list contains 2 awesome open-source projects with a total of 12 stars grouped into 1 categories. All projects are ranked by a project-quality score, which is calculated based on various metrics automatically collected from GitHub and different package managers. If you like to add or update projects, feel free to open an [issue](https://github.com/ml-tooling/best-of-python/issues/new/choose), submit a [pull request](https://github.com/ml-tooling/best-of-python/pulls), or directly edit the [projects.yaml](https://github.com/ml-tooling/best-of-python/edit/main/projects.yaml). Contributions are very welcome!
 
 ---
 
@@ -31,19 +31,7 @@ This curated list contains 22 awesome open-source projects with a total of 47K s
 
 ## Contents
 
-- [Data Containers & Dataframes](#data-containers--dataframes) _2 projects_
-- [Data Validation](#data-validation) _1 projects_
-- [Algorithms & Design Patterns](#algorithms--design-patterns) _1 projects_
-- [File & Path Utilities](#file--path-utilities) _1 projects_
-- [Cryptography](#cryptography) _2 projects_
-- [Configuration](#configuration) _1 projects_
-- [GUI Development](#gui-development) _1 projects_
 - [Text Data](#text-data) _1 projects_
-- [Database Clients](#database-clients) _6 projects_
-- [Data Loading & Extraction](#data-loading--extraction) _1 projects_
-- [Data Pipelines & Streaming](#data-pipelines--streaming) _1 projects_
-- [General Utilities](#general-utilities) _1 projects_
-- [Python Implementations](#python-implementations) _2 projects_
 - [Others](#others) _1 projects_
 
 ## Explanation
@@ -65,80 +53,6 @@ This curated list contains 22 awesome open-source projects with a total of 47K s
 
 <br>
 
-## Data Containers & Dataframes
-
-<a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
-
-_General-purpose data containers as well as utilities & extensions for pandas._
-
-<details><summary>Show 2 hidden projects...</summary>
-
-- <b><a href="https://github.com/docarray/docarray">docarray</a></b> (🥇25 ·  ⭐ 3.1K · 💀) - Represent, send, store and search multimodal data. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/xhochy/fletcher">fletcher</a></b> (🥈20 ·  ⭐ 230 · 💀) - Pandas ExtensionDType/Array backed by Apache Arrow. <code><a href="http://bit.ly/34MBwT8">MIT</a></code> <code><img src="https://git.io/JLy1S" style="display:inline;" width="13" height="13"></code>
-</details>
-<br>
-
-## Data Validation
-
-<a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
-
-<details><summary>Show 1 hidden projects...</summary>
-
-- <b><a href="https://github.com/seandstewart/typical">typical</a></b> (🥉16 ·  ⭐ 180 · 💀) - Typical: Fast, simple, & correct data-validation using Python 3 typing. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-</details>
-<br>
-
-## Algorithms & Design Patterns
-
-<a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
-
-<details><summary>Show 1 hidden projects...</summary>
-
-- <b><a href="https://github.com/tylerlaberge/PyPattyrn">PyPattyrn</a></b> (🥇18 ·  ⭐ 2.3K · 💀) - A simple library for implementing common design patterns. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-</details>
-<br>
-
-## File & Path Utilities
-
-<a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
-
-<details><summary>Show 1 hidden projects...</summary>
-
-- <b><a href="https://github.com/benhoyt/scandir">scandir</a></b> (🥉20 ·  ⭐ 540 · 💀) - Better directory iterator and faster os.walk(). Archived, as this.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
-</details>
-<br>
-
-## Cryptography
-
-<a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
-
-<details><summary>Show 2 hidden projects...</summary>
-
-- <b><a href="https://github.com/tink-crypto/tink">tink</a></b> (🥇32 ·  ⭐ 14K · 💀) - Tink is a multi-language, cross-platform, open source library that.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/sybrenstuvel/python-rsa">rsa</a></b> (🥉21 ·  ⭐ 490 · 💀) - Python-RSA is a pure-Python RSA implementation. <code>❗Unlicensed</code>
-</details>
-<br>
-
-## Configuration
-
-<a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
-
-<details><summary>Show 1 hidden projects...</summary>
-
-- <b><a href="https://github.com/willkg/everett">everett</a></b> (🥉15 ·  ⭐ 150 · 💀) - configuration library for python projects. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code>
-</details>
-<br>
-
-## GUI Development
-
-<a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
-
-<details><summary>Show 1 hidden projects...</summary>
-
-- <b><a href="https://github.com/python-eel/Eel">Eel</a></b> (🥇22 ·  ⭐ 6.7K · 💀) - A little Python library for making simple Electron-like HTML/JS GUI apps. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-</details>
-<br>
-
 ## Text Data
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
@@ -147,105 +61,13 @@ _General-purpose data containers as well as utilities & extensions for pandas._
 
 <br>
 
-## Database Clients
-
-<a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
-
-_Libraries for connecting to, operating, and querying databases._
-
-<details><summary><b><a href="https://github.com/googleapis/python-bigquery">python-bigquery</a></b> (🥇29 ·  ⭐ 800 · 💤) - This library has moved to.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code></summary>
-
-- [GitHub](https://github.com/googleapis/python-bigquery) (👨‍💻 170 · 🔀 320 · ⏱️ 06.03.2026):
-
-	```
-	git clone https://github.com/googleapis/python-bigquery
-	```
-- [PyPi](https://pypi.org/project/google-cloud-bigquery) (📥 170M / month):
-	```
-	pip install google-cloud-bigquery
-	```
-- [Conda](https://anaconda.org/conda-forge/google-cloud-bigquery) (📥 4.2M · ⏱️ 12.12.2026):
-	```
-	conda install -c conda-forge google-cloud-bigquery
-	```
-</details>
-<details><summary><b><a href="https://github.com/googleapis/python-bigquery-pandas">pandas-gbq</a></b> (🥇24 ·  ⭐ 490 · 💤) - This library has moved to https://github.com/googleapis/google-.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code></summary>
-
-- [GitHub](https://github.com/googleapis/python-bigquery-pandas) (👨‍💻 56 · 🔀 130 · 📥 830 · ⏱️ 13.03.2026):
-
-	```
-	git clone https://github.com/googleapis/python-bigquery-pandas
-	```
-- [PyPi](https://pypi.org/project/pandas-gbq) (📥 15M / month):
-	```
-	pip install pandas-gbq
-	```
-- [Conda](https://anaconda.org/conda-forge/pandas-gbq) (📥 2.7M · ⏱️ 01.05.2025):
-	```
-	conda install -c conda-forge pandas-gbq
-	```
-</details>
-<details><summary>Show 4 hidden projects...</summary>
-
-- <b><a href="https://github.com/elastic/elasticsearch-dsl-py">Elasticsearch DSL</a></b> (🥇30 ·  ⭐ 3.9K · 💀) - High level Python client for Elasticsearch. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/encode/databases">Databases</a></b> (🥇24 ·  ⭐ 4K · 💀) - Async database support for Python. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
-- <b><a href="https://github.com/googleapis/python-bigtable">google-cloud-bigtable</a></b> (🥇24 ·  ⭐ 75 · 💤) - This library has moved to.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/RobertCraigie/prisma-client-py">prisma</a></b> (🥈22 ·  ⭐ 2.1K · 💀) - Prisma Client Python is an auto-generated and fully type-safe.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-</details>
-<br>
-
-## Data Loading & Extraction
-
-<a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
-
-_Libraries for loading, collecting, and extracting data from a variety of data sources and formats._
-
-<details><summary>Show 1 hidden projects...</summary>
-
-- <b><a href="https://github.com/frictionlessdata/tabulator-py">tabulator-py</a></b> (🥇21 ·  ⭐ 240 · 💀) - Python library for reading and writing tabular data via streams. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-</details>
-<br>
-
-## Data Pipelines & Streaming
-
-<a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
-
-_Libraries for data batch- and stream-processing, workflow automation, job scheduling, and other data pipeline tasks._
-
-<details><summary>Show 1 hidden projects...</summary>
-
-- <b><a href="https://github.com/ploomber/ploomber">ploomber</a></b> (🥇20 ·  ⭐ 3.6K · 💀) - The fastest way to build data pipelines. Develop iteratively,.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-</details>
-<br>
-
-## General Utilities
-
-<a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
-
-<details><summary>Show 1 hidden projects...</summary>
-
-- <b><a href="https://github.com/google/pinject">pinject</a></b> (🥈18 ·  ⭐ 1.3K · 💀) - A pythonic dependency injection library. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-</details>
-<br>
-
-## Python Implementations
-
-<a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
-
-<details><summary>Show 2 hidden projects...</summary>
-
-- <b><a href="https://github.com/pyston/pyston">pyston</a></b> (🥇22 ·  ⭐ 2.5K · 💀) - (No longer maintained) A faster and highly-compatible.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/stackless-dev/stackless">stackless</a></b> (🥉15 ·  ⭐ 1K · 💀) - The Stackless Python programming language. <code>❗Unlicensed</code>
-</details>
-<br>
-
 ## Others
 
 <a href="#contents"><img align="right" width="15" height="15" src="https://git.io/JtehR" alt="Back to top"></a>
 
 <details><summary>Show 1 hidden projects...</summary>
 
-- <b><a href="https://foss.heptapod.net/openpyxl/openpyxl">openpyxl</a></b> (🥈18 ·  ⭐ 13) - A Python library to read/write Excel 2010 xlsx/xlsm files. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://foss.heptapod.net/openpyxl/openpyxl">openpyxl</a></b> (🥈18 ·  ⭐ 12) - A Python library to read/write Excel 2010 xlsx/xlsm files. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 </details>
 
 ---
