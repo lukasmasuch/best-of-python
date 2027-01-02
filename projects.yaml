@@ -2016,3 +2016,9 @@ projects:
     github_id: GeiserX/Wayback-Archive
     category: data-loading
     description: Download complete websites from the Wayback Machine with full asset preservation for offline viewing.
+  - name: sumlator
+    github_id: sumlator/sumlator-python
+    pypi_id: sumlator
+    docs_url: https://sumlator.github.io/sumlator-python/
+    category: data-loading
+    description: "Zero-dependency Python SDK and 44 CC BY 4.0 Parquet/CSV datasets (Zenodo DOI 10.5281/zenodo.25889301) for 19.5M+ multi-source website rankings, 9.0M+ deep-crawled web stacks, 50,000+ tracked technologies, and live security/AI-readiness audits."
