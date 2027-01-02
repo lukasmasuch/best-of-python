@@ -2016,3 +2016,7 @@ projects:
     github_id: GeiserX/Wayback-Archive
     category: data-loading
     description: Download complete websites from the Wayback Machine with full asset preservation for offline viewing.
+  - name: pyfect
+    github_id: tylergibbs1/pyfect
+    pypi_id: pyfect-dev
+    category: async
